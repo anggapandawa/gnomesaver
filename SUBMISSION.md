@@ -10,7 +10,7 @@
 - **Tagline:** "Set it and forget it" savings vault on Gno.land — every deposit
   auto-splits 90% spendable / 10% time-locked savings. No admin, no fees.
 - **Track / theme:** none required (open theme).
-- **Repo:** public GitHub repo (to be pushed — see "Remaining" below).
+- **Repo:** https://github.com/anggapandawa/gnomesaver (public, pushed 28 Nov 2026).
   Contains: `realm/gnomesaver.gno`, `realm/gnomesaver_test.gno`,
   `realm/gnomod.toml`, `README.md`, `BUILD_LOG.md`, `DEMO_SCRIPT.md`.
 - **Live deployment (Onyx testnet) — LIVE ✅ 27 Nov 2026:**
@@ -42,7 +42,7 @@
 
 1. [x] Faucet GNOT claimed (100 GNOT) and realm deployed on Onyx (tx hash in BUILD_LOG.md)
 2. [x] One live deposit → withdraw loop on Onyx verified and recorded
-3. [ ] Code pushed to a public GitHub repo (aa provides username or repos)
+3. [x] Code pushed to a public GitHub repo — done 28 Nov 2026: https://github.com/anggapandawa/gnomesaver
 4. [ ] Demo video recorded (<3 min) and uploaded (YouTube unlisted is fine)
 5. [ ] DoraHacks project created from the repo + video + live realm link
 6. [ ] Submit before 18 Dec 2026 01:00 UTC — do not leave it to the last day
