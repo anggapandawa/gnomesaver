@@ -3,10 +3,12 @@
 **Hackathon:** Gnome Tavern Hackathon by Gno.land (DoraHacks)
 **Submission page:** https://dorahacks.io/hackathon/gnome-tavern/detail
 **Deadline:** 18 Dec 2026, 01:00 UTC (08:00 WIB)
-**Prize pool:** $20,000 in GNOT ($10,000 upfront across 16 projects: 1st $2,000,
-2nd $1,000, 14 Builder Awards @ $500; up to $10,000 retention prizes for
-winners who keep shipping). The official Gno.land account has said the pool
-grew to $40,000, but $20,000 is the figure on the DoraHacks page — use $20,000.
+**Prize pool:** $40,000 in GNOT per DoraHacks' own promo (4 Dec 2026):
+$10,000 upfront across 16 projects (1st $2,000, 2nd $1,000, 14 Builder
+Awards @ $500) + up to $30,000 retention prizes for winners who keep
+shipping. (The DoraHacks detail page listed $20,000 when read 27 Nov 2026
+— $10,000 upfront + up to $10,000 retention; the $40,000 figure is the
+newer DoraHacks-advertised total. Upfront prizes unchanged either way.)
 
 ## What it is
 
