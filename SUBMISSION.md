@@ -2,7 +2,14 @@
 
 **Hackathon:** Gnome Tavern Hackathon by Gno.land
 **Submit here:** https://dorahacks.io/hackathon/gnome-tavern/detail
-**Deadline:** 18 Dec 2026, 01:00 UTC (08:00 WIB)
+**Deadline:** 18 Dec 2026, 01:00 UTC (08:00 WIB) — verified 6 Dec 2026 via
+DoraHacks-linked sources (detail page itself returned HTTP 405 to the text
+fetcher; deadline confirmed identical across DoraHacks promo 4 Dec 2026,
+competehub, moonhub, alphagrowth).
+**Prize pool:** $40,000 in GNOT per DoraHacks' own promo (4 Dec 2026):
+$10,000 upfront across 16 projects (1st $2,000, 2nd $1,000, 14 Builder
+Awards @ $500) + up to $30,000 retention prizes. (Detail page listed
+$20,000 when read 27 Nov 2026; upfront prizes unchanged either way.)
 
 ## What to submit
 
@@ -23,8 +30,11 @@
     final BalanceOf (5000, 1000). Deposit tx
     `G3mL/9ZyAtrE0/b4vcRTl99+8Scnj3VZ2hh9o44Igvw=`.
   Full proof in BUILD_LOG.md.
-- **Demo video:** <3 minutes, script in DEMO_SCRIPT.md. Record after the
-  testnet loop is live.
+- **Demo video:** <3 minutes, script in DEMO_SCRIPT.md (FINAL — shows the
+  EXISTING on-chain txs in the explorer, no new transaction on camera; do
+  NOT re-deposit, it would break the narration numbers). Record after the
+  testnet loop is live (it is — since 27 Nov 2026). Upload unlisted to
+  YouTube, paste the link in the DoraHacks submission.
 - **Description (paste-ready):**
   > GnomeSaver is a savings vault realm on the Gno.land testnet (Onyx).
   > Every deposit splits automatically: 90% stays spendable and 10% goes
